@@ -1,0 +1,17 @@
+name: Plan-fact scenario responsive QA
+on:
+  push:
+    branches: [qa/plan-fact-demo-20261230]
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - run: python -m pip install playwright==1.51.0
+      - run: python tests/plan-fact-demo-20261230.py
