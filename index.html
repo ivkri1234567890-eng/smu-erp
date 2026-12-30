@@ -56,7 +56,7 @@ else if(/[?&]error=/.test(q)&&/[?&]state=/.test(q)){location.replace('vk.html'+q
 <a href="https://t.me/smu_erp_diag_bot?start=site_calc" style="border: 1px solid #2b4a7e; color: #e8eefb; text-decoration: none; font-weight: 600; font-size: 18px; padding: 16px 24px; border-radius: 14px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">Посчитать потери от простоев · 3 вопроса</a>
 <a href="https://t.me/smu_erp_diag_bot?start=site_demo" style="border: 1px solid #2b4a7e; color: #e8eefb; text-decoration: none; font-weight: 600; font-size: 18px; padding: 16px 24px; border-radius: 14px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">Смотреть демо · 1 мин</a>
 </div>
-<p style="margin: -12px 0 0; font-size: 15px; color: #b9c7e2">Кнопки откроют Telegram-бота. Если вы ещё не общались с ним, нажмите «Старт», чтобы продолжить.</p>
+<p style="margin: -12px 0 0; font-size: 15px; color: #b9c7e2">Кнопки откроют Telegram-бота. Если вы ещё не общались с ним, нажмите «Старт», чтобы продолжить. <a href="#plan-fact-demo" style="color:#a9d1ff;font-weight:600;text-decoration:underline">Посмотреть пример план-факт прямо на сайте ↓</a></p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 15px; color: #9fb2d6">
 <span>✓ 200 000 ₽ — разовая лицензия</span><span>✓ Внедрение и обучение включены</span><span>✓ Пользователей — без ограничений</span><span>✓ Внедрение за 7–14 дней</span>
 </div>
@@ -81,6 +81,28 @@ else if(/[?&]error=/.test(q)&&/[?&]state=/.test(q)){location.replace('vk.html'+q
 </div>
 <div><a href="https://t.me/smu_erp_diag_bot?start=site_calc" style="background: #145bcc; color: #fff; text-decoration: none; font-weight: 600; font-size: 18px; padding: 16px 26px; border-radius: 14px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">Посчитать, сколько стоят ваши простои →</a></div>
 </div>
+</section>
+
+<section id="plan-fact-demo" aria-labelledby="demo-title" style="max-width:1200px;margin:0 auto;padding:72px 24px;scroll-margin-top:24px">
+<div style="display:flex;flex-direction:column;gap:12px">
+ <div style="font-size:14px;letter-spacing:0.11em;text-transform:uppercase;color:#7fb6ff;font-weight:600">Учебный пример · без регистрации</div>
+ <h2 id="demo-title" style="margin:0;font-family:Unbounded,sans-serif;font-weight:700;font-size:clamp(25px,4.4vw,38px);line-height:1.18">План сорван. Кто и к какому сроку исправит?</h2>
+ <p style="color:#b9c7e2;font-size:18px;margin:0">Условный объект, монтаж перегородок. Срез на 12:00. Так может выглядеть разбор отклонения на ежедневной планёрке.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px;margin-top:24px">
+ <div style="background:#102650;border:1px solid #2b4a7e;border-radius:14px;padding:18px"><div style="color:#b9c7e2">План на 12:00</div><strong style="font-size:clamp(28px,5vw,38px)">60 м²</strong></div>
+ <div style="background:#102650;border:1px solid #2b4a7e;border-radius:14px;padding:18px"><div style="color:#b9c7e2">Выполнено</div><strong style="font-size:clamp(28px,5vw,38px)">40 м²</strong></div>
+ <div style="background:#2a1730;border:1px solid #5a2a3c;border-radius:14px;padding:18px"><div style="color:#ffb3a1">Отклонение</div><strong style="font-size:clamp(28px,5vw,38px);color:#ffb3a1">−20 м²</strong></div>
+ <div style="background:#102650;border:1px solid #2b4a7e;border-radius:14px;padding:18px"><div style="color:#b9c7e2">Выполнение плана</div><strong style="font-size:clamp(28px,5vw,38px)">67%</strong></div>
+</div>
+<div style="height:12px;background:#273b5e;border-radius:6px;overflow:hidden;margin:18px 0" role="progressbar" aria-label="Выполнение плана" aria-valuemin="0" aria-valuemax="100" aria-valuenow="67"><div style="height:100%;width:66.6667%;background:#7fb6ff"></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px;margin-top:24px">
+ <article style="border:1px solid #2b4a7e;border-radius:16px;padding:20px"><h3 style="margin:0 0 9px;font-size:19px;color:#ffb3a1">1. Причина</h3><p style="margin:0;color:#b9c7e2">Не поступил материал на объект. Бригадир фиксирует конкретное препятствие, а не просто «отставание».</p></article>
+ <article style="border:1px solid #2b4a7e;border-radius:16px;padding:20px"><h3 style="margin:0 0 9px;font-size:19px;color:#7fb6ff">2. Ответственный</h3><p style="margin:0;color:#b9c7e2">Снабжение: до 14:00 подтвердить время поставки. При невозможности — сообщить руководителю и предложить замену.</p></article>
+ <article style="border:1px solid #2b4a7e;border-radius:16px;padding:20px"><h3 style="margin:0 0 9px;font-size:19px;color:#7fb6ff">3. Контроль результата</h3><p style="margin:0;color:#b9c7e2">В 17:00 бригадир обновляет факт. Если отставание сохраняется, руководитель пересматривает график или ресурсы. Само событие не считается устранённым до проверки.</p></article>
+</div>
+<p style="color:#9fb2d6;font-size:15px">Это иллюстрация управленческого сценария с условными цифрами, не действующий интерфейс, не реальный клиентский кейс и не обещание устранения отставания.</p>
+<a href="https://t.me/smu_erp_diag_bot?start=site" style="background:#145bcc;color:#fff;text-decoration:none;font-weight:600;font-size:18px;padding:14px 22px;border-radius:14px;min-height:52px;box-sizing:border-box;display:inline-flex;align-items:center">Разобрать свой объект · бесплатная диагностика</a>
 </section>
 
 <section id="vozmozhnosti" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
